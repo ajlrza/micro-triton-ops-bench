@@ -1,4 +1,4 @@
-import triton
+import triton, torch
 import triton.language as tl
 
 f_8 = tl.tensor()
